@@ -58,3 +58,21 @@ This function sets the Y velocity of <b>entity</b> to <b>velocity</b>.
 > `function setVelZ(Entity entity, double velocity)`
 
 This function sets the Z velocity of <b>entity</b> to <b>velocity</b>.
+
+### explode
+
+> `function explode(double x, double y, double z, double radius)`
+
+This function creates an explosion at (<b>x</b>, <b>y</b>, <b>z</b>) with a blast radius of <b>radius</b>
+
+### addItemInventory
+
+> `function addItemInventory(int id, int amount, int damage)`
+
+This function puts <b>amount</b> items with the id <b>id</b> and the damage <b>damage</b> into the current player's inventory.
+
+### rideAnimal
+
+> `function rideAnimal(Entity rider, Entity mount)`
+
+This function makes <b>rider</b> ride the mount <b>mount</b>.
